@@ -1,0 +1,6 @@
+{
+  "name": "Dadi Staff Guide Portal",
+  "description": "Dadi Monitoring Guide and Parent & Child English Camp Staff Ops Guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

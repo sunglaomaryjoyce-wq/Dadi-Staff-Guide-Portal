@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-slate-950: #020617;
+  
+  --color-blue-50: #eff6ff;
+  --color-blue-100: #dbeafe;
+  --color-blue-200: #bfdbfe;
+  --color-blue-300: #93c5fd;
+  --color-blue-400: #60a5fa;
+  --color-blue-500: #3b82f6;
+  --color-blue-600: #2563eb;
+  --color-blue-700: #1d4ed8;
+  --color-blue-800: #1e40af;
+  --color-blue-900: #1e3a8a;
+  --color-blue-950: #172554;
+  
+  --color-brand-50: #f8fafc;
+  --color-brand-100: #f1f5f9;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: var(--color-blue-700);
+  --color-brand-700: var(--color-blue-700);
+  --color-brand-900: var(--color-slate-900);
+  
+  --color-forest-50: #f0fdf4;
+  --color-forest-500: #22c55e;
+  --color-forest-600: #16a34a;
+  --color-forest-700: #15803d;
+}
+
+/* Custom visual rules */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-slate-100) !important;
+  color: var(--color-slate-900);
+}
+
+h1, h2, h3, h4, h5, h6, .font-display, [class*="text-slate-900"], [class*="text-slate-950"] {
+  font-family: var(--font-display);
+  color: var(--color-slate-900) !important;
+}
+
+/* Primary buttons should look super clean and carry high contrast ratio */
+button.bg-blue-600, .bg-blue-600, button.bg-brand-600, .bg-brand-600 {
+  background-color: var(--color-blue-700) !important;
+  color: #ffffff !important;
+}
+button.bg-blue-600:hover, .bg-blue-600:hover, button.bg-brand-600:hover {
+  background-color: var(--color-blue-800) !important;
+}
+
+button.text-blue-600, .text-blue-600 {
+  color: var(--color-blue-700) !important;
+}
+button.text-blue-600:hover, .text-blue-600:hover {
+  color: var(--color-blue-800) !important;
+}
